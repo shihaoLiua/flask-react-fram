@@ -40,3 +40,4 @@ docker-data/
 
 # Logs
 *.log
+.claude/settings.local.json
