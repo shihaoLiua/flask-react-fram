@@ -1,0 +1,49 @@
+/* 控制面板样式 */
+
+.dashboard-card {
+  background: #1b2838 !important;
+  border: 1px solid #2d4a6a !important;
+  border-radius: 8px !important;
+}
+
+.dashboard-card .ant-card-head {
+  border-bottom: 1px solid #2d4a6a !important;
+  color: #e8edf5 !important;
+}
+
+.dashboard-card .ant-card-body {
+  padding: 20px;
+}
+
+/* 系统状态项 */
+.status-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #243447;
+  border-radius: 6px;
+  border: 1px solid #2d4a6a;
+}
+
+.status-item:hover {
+  border-color: #1677ff;
+}
+
+/* 表格 */
+.dashboard-table .ant-table {
+  background: transparent !important;
+}
+
+.dashboard-table .ant-table-thead > tr > th {
+  background: #162b42 !important;
+  border-bottom: 1px solid #2d4a6a !important;
+}
+
+.dashboard-table .ant-table-tbody > tr > td {
+  border-bottom: 1px solid #1d3557 !important;
+}
+
+.dashboard-table .ant-table-tbody > tr:hover > td {
+  background: rgba(22, 119, 255, 0.08) !important;
+}

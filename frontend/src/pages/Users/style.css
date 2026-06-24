@@ -1,0 +1,103 @@
+/* 用户管理页面样式 */
+
+.users-card {
+  background: #1b2838 !important;
+  border: 1px solid #2d4a6a !important;
+  border-radius: 8px !important;
+}
+
+/* 表格样式 */
+.users-table .ant-table {
+  background: transparent !important;
+}
+
+.users-table .ant-table-thead > tr > th {
+  background: #162b42 !important;
+  color: #e8edf5 !important;
+  border-bottom: 1px solid #2d4a6a !important;
+}
+
+.users-table .ant-table-tbody > tr > td {
+  background: transparent !important;
+  border-bottom: 1px solid #1d3557 !important;
+  color: #8899aa !important;
+}
+
+.users-table .ant-table-tbody > tr:hover > td {
+  background: rgba(22, 119, 255, 0.06) !important;
+}
+
+.users-table .ant-table-tbody > tr.ant-table-row-selected > td {
+  background: rgba(22, 119, 255, 0.1) !important;
+}
+
+.users-table .ant-pagination {
+  color: #8899aa;
+}
+
+.users-table .ant-pagination .ant-pagination-item {
+  background: transparent;
+  border-color: #2d4a6a;
+}
+
+.users-table .ant-pagination .ant-pagination-item a {
+  color: #8899aa;
+}
+
+.users-table .ant-pagination .ant-pagination-item-active {
+  border-color: #1677ff;
+}
+
+.users-table .ant-pagination .ant-pagination-item-active a {
+  color: #1677ff;
+}
+
+/* 搜索框 */
+.users-card .ant-input-search .ant-input {
+  background: #243447 !important;
+  border-color: #2d4a6a !important;
+  color: #e8edf5 !important;
+}
+
+.users-card .ant-input-search .ant-input::placeholder {
+  color: #5a6b7c;
+}
+
+/* Modal 样式适配深色主题 */
+.ant-modal-content {
+  background: #1b2838 !important;
+}
+
+.ant-modal-header {
+  background: #0d1b2a !important;
+  border-bottom: 1px solid #2d4a6a !important;
+}
+
+.ant-modal-title {
+  color: #e8edf5 !important;
+}
+
+.ant-modal-close {
+  color: #8899aa !important;
+}
+
+/* Descriptions 适配深色主题 */
+.ant-descriptions-bordered .ant-descriptions-header {
+  margin-bottom: 8px;
+}
+
+.ant-descriptions-bordered .ant-descriptions-view {
+  border: 1px solid #2d4a6a !important;
+}
+
+.ant-descriptions-bordered .ant-descriptions-item-label {
+  background: #162b42 !important;
+  color: #8899aa !important;
+  border-right: 1px solid #2d4a6a !important;
+}
+
+.ant-descriptions-bordered .ant-descriptions-item-content {
+  background: #1b2838 !important;
+  color: #e8edf5 !important;
+  border-bottom: 1px solid #2d4a6a !important;
+}

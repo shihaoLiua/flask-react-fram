@@ -1,0 +1,55 @@
+/* 登录页面样式 */
+
+.login-card {
+  width: 420px;
+  background: #1b2838 !important;
+  border: 1px solid #2d4a6a !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  position: relative;
+  z-index: 1;
+}
+
+.login-header {
+  text-align: center;
+  padding: 8px 0;
+}
+
+.login-logo {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 16px;
+  background: linear-gradient(135deg, #1677ff 0%, #0958d9 100%);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-logo-icon {
+  font-size: 32px;
+  color: #ffffff;
+}
+
+.login-title {
+  color: #e8edf5 !important;
+  margin-bottom: 4px !important;
+}
+
+.login-subtitle {
+  color: #8899aa;
+  font-size: 14px;
+}
+
+.login-footer {
+  text-align: center;
+  padding-top: 8px;
+}
+
+.login-link {
+  color: #1677ff !important;
+}
+
+.login-link:hover {
+  color: #4096ff !important;
+}

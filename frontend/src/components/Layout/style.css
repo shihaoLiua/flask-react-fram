@@ -1,0 +1,124 @@
+/* 布局样式 */
+
+.app-layout {
+  min-height: 100vh;
+}
+
+/* 侧边栏 */
+.app-sider {
+  border-right: 1px solid #1d3557;
+  overflow: auto;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 10;
+}
+
+/* Logo 区域 */
+.app-logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  border-bottom: 1px solid #1d3557;
+  background: rgba(10, 22, 40, 0.8);
+}
+
+.app-logo-icon {
+  font-size: 28px;
+  color: #1677ff;
+}
+
+.app-logo-text {
+  line-height: 1.2;
+}
+
+/* 导航菜单 */
+.app-menu {
+  border-inline-end: none !important;
+  padding: 8px 0;
+}
+
+/* 顶部导航 */
+.app-header {
+  background: #0a1628 !important;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #1d3557;
+  position: sticky;
+  top: 0;
+  z-index: 9;
+  margin-left: 240px;
+}
+
+.header-trigger {
+  font-size: 18px;
+  color: #8899aa !important;
+}
+
+.header-trigger:hover {
+  color: #e8edf5 !important;
+}
+
+/* 内容区域 */
+.app-content {
+  margin: 24px;
+  margin-left: 264px;
+  min-height: calc(100vh - 112px);
+  padding: 0;
+}
+
+/* 页面标题 */
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #e8edf5;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  color: #8899aa;
+  font-size: 14px;
+}
+
+/* 统计卡片 */
+.stat-card {
+  background: #1b2838;
+  border: 1px solid #2d4a6a;
+  border-radius: 8px;
+  padding: 24px;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  border-color: #1677ff;
+  box-shadow: 0 4px 12px rgba(22, 119, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+.stat-card-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1677ff;
+  margin-bottom: 4px;
+}
+
+.stat-card-label {
+  font-size: 14px;
+  color: #8899aa;
+}
+
+.stat-card-icon {
+  font-size: 32px;
+  color: #2d4a6a;
+}
